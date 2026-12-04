@@ -1,0 +1,6 @@
+{
+  "name": "DriftGuard",
+  "description": "Real-time IoT data ingestion pipeline with schema versioning, automatic drift detection, normalization, dead-letter queue recovery, and lakehouse storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
